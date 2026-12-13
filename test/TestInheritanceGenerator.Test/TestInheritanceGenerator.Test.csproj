@@ -16,7 +16,7 @@
 		<PackageReference Include="MSTest" Version="4.5.3" />
 		<!-- Direct reference only to override the vulnerable transitive version (9.0.6) pulled in via the
 		     Microsoft.CodeAnalysis.*.Testing packages (CVE-2026-84008, CVE-2026-70162). Remove once they depend on a patched version. -->
-		<PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
+		<PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
 	</ItemGroup>
 
 	<ItemGroup>
