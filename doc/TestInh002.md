@@ -7,7 +7,7 @@ The package is unable to find the test assembly which contains the tests to inhe
 ## Rule description
 
 To be able to find the test classes to inherit from, the assembly containing the tests must be referenced
-from the project referencing this package and it's name must match the assembly name of this project, like this:
+from the project referencing this package and its name must match the assembly name of this project, like this:
 
 * Example.Test.V2 -> Example.Test.V1
 * Example.Test.V2_0 -> Example.Test.V1_3

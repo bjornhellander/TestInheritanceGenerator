@@ -1,0 +1,33 @@
+<Solution>
+  <Folder Name="/0 - Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".github/dependabot.yml" />
+    <File Path=".github/workflows/build.yml" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="HOWTO.txt" />
+    <File Path="LICENSE.txt" />
+    <File Path="nuget.config" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/1 - doc/">
+    <File Path="doc/TestInh001.md" />
+    <File Path="doc/TestInh002.md" />
+    <File Path="doc/TestInh003.md" />
+  </Folder>
+  <Folder Name="/2 - src/">
+    <File Path="src/Directory.Build.props" />
+    <Project Path="src/TestInheritanceGenerator.Annotations/TestInheritanceGenerator.Annotations.csproj" />
+    <Project Path="src/TestInheritanceGenerator/TestInheritanceGenerator.csproj" />
+  </Folder>
+  <Folder Name="/3 - test/">
+    <Project Path="test/Example.MSTest1/Example.MSTest1.csproj" />
+    <Project Path="test/Example.MSTest2/Example.MSTest2.csproj" />
+    <Project Path="test/Example.NUnitTest1/Example.NUnitTest1.csproj" />
+    <Project Path="test/Example.NUnitTest2/Example.NUnitTest2.csproj" />
+    <Project Path="test/Example.XUnitTest1/Example.XUnitTest1.csproj" />
+    <Project Path="test/Example.XUnitTest2/Example.XUnitTest2.csproj" />
+    <Project Path="test/TestInheritanceGenerator.Test/TestInheritanceGenerator.Test.csproj" />
+  </Folder>
+</Solution>
